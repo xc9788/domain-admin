@@ -1,3 +1,38 @@
+- v1.6.80(2026-11-08)
+    - chore: .dockerignore 排除 .git 与 .gitignore (#231)
+    - fix: 定时任务卡死导致证书/域名到期通知无法发送 (#230)
+    - fix requirements
+    - update setup python version
+    - update python version
+    - update  python version
+
+- v1.6.79(2026-11-01)
+    - fix test config
+    - fix Missing authorization on getGroupUserList allows cross-user group member disclosure
+    - docs: replace the dead Alexa Top 1M link in the development guide (#227)
+    - fix doc
+
+- v1.6.78(2026-06-07)
+    - 修复多级域名问题
+
+- v1.6.77(2026-05-24)
+    - fix close #220
+    - fix: 修复证书过期误报并优化不可达场景回退刷新 (#219)
+
+- v1.6.76(2026-04-04)
+    - fix: 根域名写入为空的问题
+    - Merge branch 'master' of github.com:dromara/domain-admin
+    - fix uk
+    - feat: 新增单点登录功能 (#217)
+
+- v1.6.75(2026-03-15)
+    - fix getDomainInfoById not permission for admin
+
+- v1.6.74(2025-12-22)
+    - 增加升级脚本 for #211
+    - feat: implement dns-host association and auto-renew result tracking (#211)
+    - Update CMD to bind to IPv6 address (#210)
+
 - v1.6.73(2025-10-19)
     - fix
 

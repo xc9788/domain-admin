@@ -45,7 +45,9 @@ class DomainUtilTest(unittest.TestCase):
             # 'airdry.com.my'
             # 'karinasharpe.com.au',
             # 'cvc.cx',
-            'www.audiosolutions.lt',
+            # 'www.audiosolutions.lt',
+            # 't.uk',
+            'sakura.co'
         ]
 
         for domain in domain_list:
